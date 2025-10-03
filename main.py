@@ -81,9 +81,10 @@ class LinePathElement(SvgElement):
 				points[i-1].x,
 				points[i-1].y,
 				points[i].x,
-				points[i].y,
-				True
+				points[i].y
 			)
+			if i+1 == len(points):
+				line.arrow = True
 			self.lines.append(line)
 
 
